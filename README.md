@@ -76,3 +76,5 @@ kubectl create secret tls nginx-tls \
 `192.168.49.2 nginx.local`
 
 `kubectl get ingress`
+
+![kube-2](/img/kube-2.png)
