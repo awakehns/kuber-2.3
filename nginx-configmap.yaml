@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nginx-html
+data:
+  index.html: |
+    <html>
+    <head><title>HTTPS</title></head>
+    <body>
+    <h1>HTTPS WORKS 🔐</h1>
+    </body>
+    </html>
